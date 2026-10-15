@@ -1,6 +1,6 @@
 ## Amazon Number Validator
 
-![Amazon Number Validator](https://raw.githubusercontent.com/alexrony21/amazon-number-validator/refs/heads/main/amazon-number-checker.png)
+![Amazon Number Validator](https://raw.githubusercontent.com/alexrony21/amazon-number-validator/refs/heads/main/amazon-number-checker-github.png)
 
 ---
 
@@ -16,15 +16,15 @@
 
 ## 📘 Use Cases
 
-* **Data Cleansing:** Purge invalid entries from your marketing lists.
-* **CRM Optimization:** Keep your customer database updated and reachable.
-* **Preprocessing:** Validate datasets before importing them into larger systems.
+* **Data Cleansing:** Purge invalid entries from your marketing lists
+* **CRM Optimization:** Keep your customer database updated and reachable
+* **Preprocessing:** Validate datasets before importing them into larger systems
 
 ---
 
 ## 🤝 Get in Touch
 
-if you want to purchase,
+if you want to purchase ,
 
 - Email     : elowenreply@gmail.com
 - Telegram  : [@thepythoncode97](https://t.me/thepythoncode97)
